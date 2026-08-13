@@ -1,0 +1,17 @@
+body {
+    background-color:rgb(5, 56, 59)
+    font-family:arial, helvetica, sans-serif;
+}
+h1 {
+    color:rgb
+
+}
+p {
+    font-sizes : 25px;
+}
+.kortti {
+    background-color: rgb(0, 119, 255);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
